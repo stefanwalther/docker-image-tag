@@ -2,8 +2,6 @@
 
 > CLI tool to search for tags in Docker images (using Docker Registry v2).
 
-[![CircleCI](https://img.shields.io/circleci/project/github/stefanwalther/docker-image-tag.svg?logo=circleci)](https://circleci.com/gh/stefanwalther/docker-image-tag/tree/master)
-
 ---
 
 ## Motivation
@@ -108,15 +106,6 @@ $ docker-image-tag version
 * [twitter](http://twitter.com/waltherstefan)  
 * [github.com/stefanwalther](http://github.com/stefanwalther) 
 * [LinkedIn](https://www.linkedin.com/in/stefanwalther/)
-
-### Contributing
-Pull requests and stars are always welcome. For bugs and feature requests, [please create an issue](https://github.com/stefanwalther/docker-image-tag/issues). The process for contributing is outlined below:
-
-1. Create a fork of the project
-2. Work on whatever bug or feature you wish
-3. Create a pull request (PR)
-
-I cannot guarantee that I will merge all PRs but I will evaluate them all.
 
 ### License
 MIT
